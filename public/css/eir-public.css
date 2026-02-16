@@ -1,0 +1,194 @@
+/**
+ * Public styles for Event Interaction Rating
+ */
+.eir-voting-container {
+    background: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    padding: 3px 8px;
+    margin: 5px 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+}
+
+.btn-group-sm>.btn {
+    padding: 1px 6px;
+    font-size: 12px;
+    line-height: 1.2;
+}
+
+.eir-stars {
+    display: inline-flex;
+    gap: 0px;
+}
+
+.eir-star {
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.eir-star i.fas.fa-star {
+    color: #ffc107;
+}
+
+/* Like/Dislike Section */
+.eir-likes-container {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.eir-like, .eir-dislike {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    font-size: 14px;
+}
+
+.eir-like {
+    color: #198754;
+}
+
+.eir-dislike {
+    color: #dc3545;
+}
+
+.eir-like:hover {
+    color: #157347;
+}
+
+.eir-dislike:hover {
+    color: #bb2d3b;
+}
+
+.eir-like.active {
+    color: #157347;
+}
+
+.eir-dislike.active {
+    color: #bb2d3b;
+}
+
+/* Attendance Buttons */
+.eir-attendance-container {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 0 10px;
+    padding: 0 10px;
+    border-left: 1px solid #dee2e6;
+    border-right: 1px solid #dee2e6;
+}
+
+.eir-button {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    padding: 2px 8px;
+    border: none;
+    border-radius: 3px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.eir-button.eir-attend {
+    background: #19875420;
+    color: #198754;
+}
+
+.eir-button.eir-not-attend {
+    background: #dc354520;
+    color: #dc3545;
+}
+
+.eir-button.eir-attend:hover, 
+.eir-button.eir-attend.active {
+    background: #198754;
+    color: white;
+}
+
+.eir-button.eir-not-attend:hover, 
+.eir-button.eir-not-attend.active {
+    background: #dc3545;
+    color: white;
+}
+
+.eir-count {
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* Rating Stars */
+.eir-ratings-container {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.eir-rating-stats {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    font-size: 12px;
+    color: #6c757d;
+}
+
+.eir-average {
+    font-weight: 500;
+    color: #333;
+}
+
+.eir-expired-message {
+    margin-top: 5px;
+    color: #f44336;
+    font-size: 12px;
+}
+
+/* Notifications */
+.eir-notification {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 8px 16px;
+    border-radius: 4px;
+    color: white;
+    font-size: 13px;
+    z-index: 9999;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    animation: slideIn 0.3s ease-out;
+}
+
+.eir-notification-success {
+    background-color: #198754;
+}
+
+.eir-notification-error {
+    background-color: #dc3545;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Responsive Design - Only for very small screens */
+@media (max-width: 480px) {
+    .eir-voting-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 2px 6px;
+    }
+} 

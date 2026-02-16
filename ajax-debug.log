@@ -1,0 +1,888 @@
+[2025-04-30 13:30:59] AJAX isteği alındı
+[2025-04-30 13:30:59] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 358
+    [vote_type] => like
+    [security] => 14766c10d8
+)
+
+[2025-04-30 13:30:59] AJAX isteği alındı
+[2025-04-30 13:30:59] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 358
+    [vote_type] => like
+    [security] => 14766c10d8
+)
+
+[2025-04-30 13:31:01] Nonce kontrol: Başarılı
+[2025-04-30 13:31:01] İşleniyor: post_id=358, vote_type=like, rating=1
+[2025-04-30 13:31:01] Tablo kontrol ediliyor: wp_event_votes
+[2025-04-30 13:31:01] Nonce kontrol: Başarılı
+[2025-04-30 13:31:01] İşleniyor: post_id=358, vote_type=like, rating=1
+[2025-04-30 13:31:01] Tablo kontrol ediliyor: wp_event_votes
+[2025-04-30 13:31:01] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-04-30 13:31:01] Mevcut zaman: 2025-04-30 16:31:01
+[2025-04-30 13:31:01] Oy kategorisi: like
+[2025-04-30 13:31:01] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-04-30 13:31:01] Mevcut zaman: 2025-04-30 16:31:01
+[2025-04-30 13:31:01] Oy kategorisi: like
+[2025-04-30 13:31:01] Beğeni oyları silindi: like=Evet, dislike=Evet
+[2025-04-30 13:31:01] Eklenecek veri: Array
+(
+    [post_id] => 358
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 28e17ae25b7b5db05d0d77c4d7bc4f22
+    [vote_type] => like
+    [vote_value] => 1
+    [vote_date] => 2025-04-30 16:31:01
+)
+
+[2025-04-30 13:31:01] Beğeni oyları silindi: like=Evet, dislike=Evet
+[2025-04-30 13:31:01] Eklenecek veri: Array
+(
+    [post_id] => 358
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 28e17ae25b7b5db05d0d77c4d7bc4f22
+    [vote_type] => like
+    [vote_value] => 1
+    [vote_date] => 2025-04-30 16:31:01
+)
+
+[2025-04-30 13:31:01] Yeni oy eklendi: Başarılı
+[2025-04-30 13:31:01] İstatistikler: Array
+(
+    [like] => 1
+    [dislike] => 0
+    [attend] => 0
+    [not_attend] => 0
+    [average] => 0
+    [total] => 0
+)
+
+[2025-04-30 13:31:01] Yeni oy eklendi: Başarılı
+[2025-04-30 13:31:01] İstatistikler: Array
+(
+    [like] => 2
+    [dislike] => 0
+    [attend] => 0
+    [not_attend] => 0
+    [average] => 0
+    [total] => 0
+)
+
+[2025-04-30 13:31:16] AJAX isteği alındı
+[2025-04-30 13:31:16] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 358
+    [vote_type] => rating
+    [rating] => 5
+    [security] => 14766c10d8
+)
+
+[2025-04-30 13:31:16] AJAX isteği alındı
+[2025-04-30 13:31:16] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 358
+    [vote_type] => rating
+    [rating] => 5
+    [security] => 14766c10d8
+)
+
+[2025-04-30 13:31:18] Nonce kontrol: Başarılı
+[2025-04-30 13:31:18] İşleniyor: post_id=358, vote_type=rating, rating=5
+[2025-04-30 13:31:18] Tablo kontrol ediliyor: wp_event_votes
+[2025-04-30 13:31:18] Nonce kontrol: Başarılı
+[2025-04-30 13:31:18] İşleniyor: post_id=358, vote_type=rating, rating=5
+[2025-04-30 13:31:18] Tablo kontrol ediliyor: wp_event_votes
+[2025-04-30 13:31:18] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-04-30 13:31:18] Mevcut zaman: 2025-04-30 16:31:18
+[2025-04-30 13:31:18] Oy kategorisi: rating
+[2025-04-30 13:31:18] Derecelendirme oyları silindi: Evet
+[2025-04-30 13:31:18] Eklenecek veri: Array
+(
+    [post_id] => 358
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 28e17ae25b7b5db05d0d77c4d7bc4f22
+    [vote_type] => rating
+    [vote_value] => 5
+    [vote_date] => 2025-04-30 16:31:18
+)
+
+[2025-04-30 13:31:18] Yeni oy eklendi: Başarılı
+[2025-04-30 13:31:18] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-04-30 13:31:18] Mevcut zaman: 2025-04-30 16:31:18
+[2025-04-30 13:31:18] Oy kategorisi: rating
+[2025-04-30 13:31:18] İstatistikler: Array
+(
+    [like] => 2
+    [dislike] => 0
+    [attend] => 0
+    [not_attend] => 0
+    [average] => 5
+    [total] => 1
+)
+
+[2025-04-30 13:31:18] Derecelendirme oyları silindi: Evet
+[2025-04-30 13:31:18] Eklenecek veri: Array
+(
+    [post_id] => 358
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 28e17ae25b7b5db05d0d77c4d7bc4f22
+    [vote_type] => rating
+    [vote_value] => 5
+    [vote_date] => 2025-04-30 16:31:18
+)
+
+[2025-04-30 13:31:18] Yeni oy eklendi: Başarılı
+[2025-04-30 13:31:18] İstatistikler: Array
+(
+    [like] => 2
+    [dislike] => 0
+    [attend] => 0
+    [not_attend] => 0
+    [average] => 5
+    [total] => 1
+)
+
+[2025-08-11 14:43:40] AJAX isteği alındı
+[2025-08-11 14:43:40] AJAX isteği alındı
+[2025-08-11 14:43:40] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 351
+    [vote_type] => rating
+    [rating] => 3
+    [security] => eed21e0886
+)
+
+[2025-08-11 14:43:40] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 351
+    [vote_type] => rating
+    [rating] => 3
+    [security] => eed21e0886
+)
+
+[2025-08-11 14:43:41] AJAX isteği alındı
+[2025-08-11 14:43:41] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 351
+    [vote_type] => rating
+    [rating] => 3
+    [security] => eed21e0886
+)
+
+[2025-08-11 14:43:41] AJAX isteği alındı
+[2025-08-11 14:43:41] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 351
+    [vote_type] => rating
+    [rating] => 3
+    [security] => eed21e0886
+)
+
+[2025-08-11 14:43:42] Nonce kontrol: Başarılı
+[2025-08-11 14:43:42] İşleniyor: post_id=351, vote_type=rating, rating=3
+[2025-08-11 14:43:42] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-11 14:43:42] Nonce kontrol: Başarılı
+[2025-08-11 14:43:42] İşleniyor: post_id=351, vote_type=rating, rating=3
+[2025-08-11 14:43:42] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-11 14:43:42] AJAX isteği alındı
+[2025-08-11 14:43:42] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 351
+    [vote_type] => rating
+    [rating] => 5
+    [security] => eed21e0886
+)
+
+[2025-08-11 14:43:42] AJAX isteği alındı
+[2025-08-11 14:43:42] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 351
+    [vote_type] => rating
+    [rating] => 5
+    [security] => eed21e0886
+)
+
+[2025-08-11 14:43:42] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-11 14:43:42] Mevcut zaman: 2025-08-11 17:43:42
+[2025-08-11 14:43:42] Mevcut zaman: 2025-08-11 17:43:42
+[2025-08-11 14:43:42] Oy kategorisi: rating
+[2025-08-11 14:43:42] Oy kategorisi: rating
+[2025-08-11 14:43:42] Derecelendirme oyları silindi: Evet
+[2025-08-11 14:43:42] Derecelendirme oyları silindi: Evet
+[2025-08-11 14:43:42] Eklenecek veri: Array
+(
+    [post_id] => 351
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => rating
+    [vote_value] => 3
+    [vote_date] => 2025-08-11 17:43:42
+)
+
+[2025-08-11 14:43:42] Yeni oy eklendi: Başarılı
+[2025-08-11 14:43:42] Yeni oy eklendi: Başarılı
+[2025-08-11 14:43:42] İstatistikler: Array
+(
+    [like] => 1
+    [dislike] => 0
+    [attend] => 2
+    [not_attend] => 1
+    [average] => 2.2
+    [total] => 5
+)
+
+[2025-08-11 14:43:42] İstatistikler: Array
+(
+    [like] => 1
+    [dislike] => 0
+    [attend] => 2
+    [not_attend] => 1
+    [average] => 2.2
+    [total] => 5
+)
+
+[2025-08-11 14:43:43] AJAX isteği alındı
+[2025-08-11 14:43:43] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 351
+    [vote_type] => rating
+    [rating] => 3
+    [security] => eed21e0886
+)
+
+[2025-08-11 14:43:43] AJAX isteği alındı
+[2025-08-11 14:43:43] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 351
+    [vote_type] => rating
+    [rating] => 3
+    [security] => eed21e0886
+)
+
+[2025-08-11 14:43:44] Nonce kontrol: Başarılı
+[2025-08-11 14:43:44] İşleniyor: post_id=351, vote_type=rating, rating=3
+[2025-08-11 14:43:44] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-11 14:43:44] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-11 14:43:44] Mevcut zaman: 2025-08-11 17:43:44
+[2025-08-11 14:43:44] Oy kategorisi: rating
+[2025-08-11 14:43:44] Derecelendirme oyları silindi: Evet
+[2025-08-11 14:43:44] Eklenecek veri: Array
+(
+    [post_id] => 351
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => rating
+    [vote_value] => 3
+    [vote_date] => 2025-08-11 17:43:44
+)
+
+[2025-08-11 14:43:44] Yeni oy eklendi: Başarılı
+[2025-08-11 14:43:44] İstatistikler: Array
+(
+    [like] => 1
+    [dislike] => 0
+    [attend] => 2
+    [not_attend] => 1
+    [average] => 2
+    [total] => 4
+)
+
+[2025-08-11 14:43:44] AJAX isteği alındı
+[2025-08-11 14:43:44] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 351
+    [vote_type] => rating
+    [rating] => 5
+    [security] => eed21e0886
+)
+
+[2025-08-11 14:43:44] Nonce kontrol: Başarılı
+[2025-08-11 14:43:44] İşleniyor: post_id=351, vote_type=rating, rating=3
+[2025-08-11 14:43:44] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-11 14:43:44] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-11 14:43:44] Mevcut zaman: 2025-08-11 17:43:44
+[2025-08-11 14:43:44] Oy kategorisi: rating
+[2025-08-11 14:43:44] Derecelendirme oyları silindi: Evet
+[2025-08-11 14:43:44] Eklenecek veri: Array
+(
+    [post_id] => 351
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => rating
+    [vote_value] => 3
+    [vote_date] => 2025-08-11 17:43:44
+)
+
+[2025-08-11 14:43:44] Yeni oy eklendi: Başarılı
+[2025-08-11 14:43:44] İstatistikler: Array
+(
+    [like] => 1
+    [dislike] => 0
+    [attend] => 2
+    [not_attend] => 1
+    [average] => 2
+    [total] => 4
+)
+
+[2025-08-11 14:43:44] AJAX isteği alındı
+[2025-08-11 14:43:44] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 351
+    [vote_type] => rating
+    [rating] => 5
+    [security] => eed21e0886
+)
+
+[2025-08-11 14:43:45] Nonce kontrol: Başarılı
+[2025-08-11 14:43:45] İşleniyor: post_id=351, vote_type=rating, rating=5
+[2025-08-11 14:43:45] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-11 14:43:45] Nonce kontrol: Başarılı
+[2025-08-11 14:43:45] İşleniyor: post_id=351, vote_type=rating, rating=5
+[2025-08-11 14:43:45] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-11 14:43:45] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-11 14:43:45] Mevcut zaman: 2025-08-11 17:43:45
+[2025-08-11 14:43:45] Oy kategorisi: rating
+[2025-08-11 14:43:45] Derecelendirme oyları silindi: Evet
+[2025-08-11 14:43:45] Eklenecek veri: Array
+(
+    [post_id] => 351
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => rating
+    [vote_value] => 5
+    [vote_date] => 2025-08-11 17:43:45
+)
+
+[2025-08-11 14:43:45] Yeni oy eklendi: Başarılı
+[2025-08-11 14:43:45] İstatistikler: Array
+(
+    [like] => 1
+    [dislike] => 0
+    [attend] => 2
+    [not_attend] => 1
+    [average] => 2.5
+    [total] => 4
+)
+
+[2025-08-11 14:43:45] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-11 14:43:45] Mevcut zaman: 2025-08-11 17:43:45
+[2025-08-11 14:43:45] Oy kategorisi: rating
+[2025-08-11 14:43:45] Derecelendirme oyları silindi: Evet
+[2025-08-11 14:43:45] Eklenecek veri: Array
+(
+    [post_id] => 351
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => rating
+    [vote_value] => 5
+    [vote_date] => 2025-08-11 17:43:45
+)
+
+[2025-08-11 14:43:45] Yeni oy eklendi: Başarılı
+[2025-08-11 14:43:45] İstatistikler: Array
+(
+    [like] => 1
+    [dislike] => 0
+    [attend] => 2
+    [not_attend] => 1
+    [average] => 2.5
+    [total] => 4
+)
+
+[2025-08-11 14:43:47] Nonce kontrol: Başarılı
+[2025-08-11 14:43:47] İşleniyor: post_id=351, vote_type=rating, rating=3
+[2025-08-11 14:43:47] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-11 14:43:47] Nonce kontrol: Başarılı
+[2025-08-11 14:43:47] İşleniyor: post_id=351, vote_type=rating, rating=3
+[2025-08-11 14:43:47] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-11 14:43:47] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-11 14:43:47] Mevcut zaman: 2025-08-11 17:43:47
+[2025-08-11 14:43:47] Oy kategorisi: rating
+[2025-08-11 14:43:47] Derecelendirme oyları silindi: Evet
+[2025-08-11 14:43:47] Eklenecek veri: Array
+(
+    [post_id] => 351
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => rating
+    [vote_value] => 3
+    [vote_date] => 2025-08-11 17:43:47
+)
+
+[2025-08-11 14:43:47] Yeni oy eklendi: Başarılı
+[2025-08-11 14:43:47] İstatistikler: Array
+(
+    [like] => 1
+    [dislike] => 0
+    [attend] => 2
+    [not_attend] => 1
+    [average] => 2
+    [total] => 4
+)
+
+[2025-08-11 14:43:47] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-11 14:43:47] Mevcut zaman: 2025-08-11 17:43:47
+[2025-08-11 14:43:47] Oy kategorisi: rating
+[2025-08-11 14:43:47] Derecelendirme oyları silindi: Evet
+[2025-08-11 14:43:47] Eklenecek veri: Array
+(
+    [post_id] => 351
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => rating
+    [vote_value] => 3
+    [vote_date] => 2025-08-11 17:43:47
+)
+
+[2025-08-11 14:43:47] Yeni oy eklendi: Başarılı
+[2025-08-11 14:43:47] İstatistikler: Array
+(
+    [like] => 1
+    [dislike] => 0
+    [attend] => 2
+    [not_attend] => 1
+    [average] => 2
+    [total] => 4
+)
+
+[2025-08-11 14:43:47] AJAX isteği alındı
+[2025-08-11 14:43:47] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 351
+    [vote_type] => rating
+    [rating] => 5
+    [security] => eed21e0886
+)
+
+[2025-08-11 14:43:47] AJAX isteği alındı
+[2025-08-11 14:43:47] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 351
+    [vote_type] => rating
+    [rating] => 5
+    [security] => eed21e0886
+)
+
+[2025-08-11 14:43:47] Nonce kontrol: Başarılı
+[2025-08-11 14:43:47] İşleniyor: post_id=351, vote_type=rating, rating=5
+[2025-08-11 14:43:47] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-11 14:43:47] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-11 14:43:47] Mevcut zaman: 2025-08-11 17:43:47
+[2025-08-11 14:43:47] Oy kategorisi: rating
+[2025-08-11 14:43:47] Derecelendirme oyları silindi: Evet
+[2025-08-11 14:43:47] Eklenecek veri: Array
+(
+    [post_id] => 351
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => rating
+    [vote_value] => 5
+    [vote_date] => 2025-08-11 17:43:47
+)
+
+[2025-08-11 14:43:47] Yeni oy eklendi: Başarılı
+[2025-08-11 14:43:47] İstatistikler: Array
+(
+    [like] => 1
+    [dislike] => 0
+    [attend] => 2
+    [not_attend] => 1
+    [average] => 2.5
+    [total] => 4
+)
+
+[2025-08-11 14:43:48] Nonce kontrol: Başarılı
+[2025-08-11 14:43:48] İşleniyor: post_id=351, vote_type=rating, rating=5
+[2025-08-11 14:43:48] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-11 14:43:48] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-11 14:43:48] Mevcut zaman: 2025-08-11 17:43:48
+[2025-08-11 14:43:48] Oy kategorisi: rating
+[2025-08-11 14:43:48] Derecelendirme oyları silindi: Evet
+[2025-08-11 14:43:48] Eklenecek veri: Array
+(
+    [post_id] => 351
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => rating
+    [vote_value] => 5
+    [vote_date] => 2025-08-11 17:43:48
+)
+
+[2025-08-11 14:43:48] Yeni oy eklendi: Başarılı
+[2025-08-11 14:43:48] İstatistikler: Array
+(
+    [like] => 1
+    [dislike] => 0
+    [attend] => 2
+    [not_attend] => 1
+    [average] => 2.5
+    [total] => 4
+)
+
+[2025-08-11 14:43:48] AJAX isteği alındı
+[2025-08-11 14:43:48] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 351
+    [vote_type] => rating
+    [rating] => 5
+    [security] => eed21e0886
+)
+
+[2025-08-11 14:43:48] AJAX isteği alındı
+[2025-08-11 14:43:48] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 351
+    [vote_type] => rating
+    [rating] => 5
+    [security] => eed21e0886
+)
+
+[2025-08-11 14:43:50] Nonce kontrol: Başarılı
+[2025-08-11 14:43:50] İşleniyor: post_id=351, vote_type=rating, rating=5
+[2025-08-11 14:43:50] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-11 14:43:50] Nonce kontrol: Başarılı
+[2025-08-11 14:43:50] İşleniyor: post_id=351, vote_type=rating, rating=5
+[2025-08-11 14:43:50] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-11 14:43:50] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-11 14:43:50] Mevcut zaman: 2025-08-11 17:43:50
+[2025-08-11 14:43:50] Oy kategorisi: rating
+[2025-08-11 14:43:50] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-11 14:43:50] Mevcut zaman: 2025-08-11 17:43:50
+[2025-08-11 14:43:50] Oy kategorisi: rating
+[2025-08-11 14:43:50] Derecelendirme oyları silindi: Evet
+[2025-08-11 14:43:50] Eklenecek veri: Array
+(
+    [post_id] => 351
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => rating
+    [vote_value] => 5
+    [vote_date] => 2025-08-11 17:43:50
+)
+
+[2025-08-11 14:43:50] Eklenecek veri: Array
+(
+    [post_id] => 351
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => rating
+    [vote_value] => 5
+    [vote_date] => 2025-08-11 17:43:50
+)
+
+[2025-08-11 14:43:50] Yeni oy eklendi: Başarılı
+[2025-08-11 14:43:50] Yeni oy eklendi: Başarılı
+[2025-08-11 14:43:50] İstatistikler: Array
+(
+    [like] => 1
+    [dislike] => 0
+    [attend] => 2
+    [not_attend] => 1
+    [average] => 3
+    [total] => 5
+)
+
+[2025-08-11 14:43:50] İstatistikler: Array
+(
+    [like] => 1
+    [dislike] => 0
+    [attend] => 2
+    [not_attend] => 1
+    [average] => 3
+    [total] => 5
+)
+
+[2025-08-11 14:43:50] Nonce kontrol: Başarılı
+[2025-08-11 14:43:50] İşleniyor: post_id=351, vote_type=rating, rating=5
+[2025-08-11 14:43:50] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-11 14:43:50] Nonce kontrol: Başarılı
+[2025-08-11 14:43:50] İşleniyor: post_id=351, vote_type=rating, rating=5
+[2025-08-11 14:43:50] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-11 14:43:50] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-11 14:43:50] Mevcut zaman: 2025-08-11 17:43:50
+[2025-08-11 14:43:50] Oy kategorisi: rating
+[2025-08-11 14:43:50] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-11 14:43:50] Mevcut zaman: 2025-08-11 17:43:50
+[2025-08-11 14:43:50] Oy kategorisi: rating
+[2025-08-11 14:43:50] Derecelendirme oyları silindi: Evet
+[2025-08-11 14:43:50] Eklenecek veri: Array
+(
+    [post_id] => 351
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => rating
+    [vote_value] => 5
+    [vote_date] => 2025-08-11 17:43:50
+)
+
+[2025-08-11 14:43:50] Derecelendirme oyları silindi: Evet
+[2025-08-11 14:43:50] Eklenecek veri: Array
+(
+    [post_id] => 351
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => rating
+    [vote_value] => 5
+    [vote_date] => 2025-08-11 17:43:50
+)
+
+[2025-08-11 14:43:50] Yeni oy eklendi: Başarılı
+[2025-08-11 14:43:50] İstatistikler: Array
+(
+    [like] => 1
+    [dislike] => 0
+    [attend] => 2
+    [not_attend] => 1
+    [average] => 2.5
+    [total] => 4
+)
+
+[2025-08-11 14:43:50] Yeni oy eklendi: Başarılı
+[2025-08-11 14:43:50] İstatistikler: Array
+(
+    [like] => 1
+    [dislike] => 0
+    [attend] => 2
+    [not_attend] => 1
+    [average] => 3
+    [total] => 5
+)
+
+[2025-08-11 14:43:51] AJAX isteği alındı
+[2025-08-11 14:43:51] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 351
+    [vote_type] => like
+    [security] => eed21e0886
+)
+
+[2025-08-11 14:43:51] AJAX isteği alındı
+[2025-08-11 14:43:51] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 351
+    [vote_type] => like
+    [security] => eed21e0886
+)
+
+[2025-08-11 14:43:53] Nonce kontrol: Başarılı
+[2025-08-11 14:43:53] İşleniyor: post_id=351, vote_type=like, rating=1
+[2025-08-11 14:43:53] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-11 14:43:53] Nonce kontrol: Başarılı
+[2025-08-11 14:43:53] İşleniyor: post_id=351, vote_type=like, rating=1
+[2025-08-11 14:43:53] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-11 14:43:53] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-11 14:43:53] Mevcut zaman: 2025-08-11 17:43:53
+[2025-08-11 14:43:53] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-11 14:43:53] Oy kategorisi: like
+[2025-08-11 14:43:53] Mevcut zaman: 2025-08-11 17:43:53
+[2025-08-11 14:43:53] Oy kategorisi: like
+[2025-08-11 14:43:53] Beğeni oyları silindi: like=Evet, dislike=Evet
+[2025-08-11 14:43:53] Beğeni oyları silindi: like=Evet, dislike=Evet
+[user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => like
+    [vote_value] => 1
+    [vote_date] => 2025-08-11 17:43:53
+)
+
+[2025-08-11 14:43:53] Eklenecek veri: Array
+(
+    [post_id] => 351
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => like
+    [vote_value] => 1
+    [vote_date] => 2025-08-11 17:43:53
+)
+
+[2025-08-11 14:43:53] Yeni oy eklendi: Başarılı
+[2025-08-11 14:43:53] Yeni oy eklendi: Başarılı
+[2025-08-11 14:43:53] İstatistikler: Array
+(
+    [like] => 3
+    [dislike] => 0
+    [attend] => 2
+    [not_attend] => 1
+    [average] => 0
+    [total] => 0
+)
+
+[2025-08-11 14:43:53] İstatistikler: Array
+(
+    [like] => 3
+    [dislike] => 0
+    [attend] => 2
+    [not_attend] => 1
+    [average] => 0
+    [total] => 0
+)
+
+[2025-08-13 15:00:28] AJAX isteği alındı
+[2025-08-13 15:00:28] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 352
+    [vote_type] => rating
+    [rating] => 5
+    [security] => 852a51d2a2
+)
+
+[2025-08-13 15:00:28] AJAX isteği alındı
+[2025-08-13 15:00:28] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 352
+    [vote_type] => rating
+    [rating] => 5
+    [security] => 852a51d2a2
+)
+
+[2025-08-13 15:00:31] Nonce kontrol: Başarılı
+[2025-08-13 15:00:31] İşleniyor: post_id=352, vote_type=rating, rating=5
+[2025-08-13 15:00:31] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-13 15:00:31] Nonce kontrol: Başarılı
+[2025-08-13 15:00:31] İşleniyor: post_id=352, vote_type=rating, rating=5
+[2025-08-13 15:00:31] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-13 15:00:31] AJAX isteği alındı
+[2025-08-13 15:00:31] AJAX isteği alındı
+[2025-08-13 15:00:31] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 352
+    [vote_type] => rating
+    [rating] => 5
+    [security] => 852a51d2a2
+)
+
+[2025-08-13 15:00:31] POST: Array
+(
+    [action] => eir_vote
+    [post_id] => 352
+    [vote_type] => rating
+    [rating] => 5
+    [security] => 852a51d2a2
+)
+
+[2025-08-13 15:00:31] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-13 15:00:31] Mevcut zaman: 2025-08-13 18:00:31
+[2025-08-13 15:00:31] Oy kategorisi: rating
+[2025-08-13 15:00:31] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-13 15:00:31] Mevcut zaman: 2025-08-13 18:00:31
+[2025-08-13 15:00:31] Oy kategorisi: rating
+[2025-08-13 15:00:31] Derecelendirme oyları silindi: Evet
+[2025-08-13 15:00:31] Eklenecek veri: Array
+(
+    [post_id] => 352
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => rating
+    [vote_value] => 5
+    [vote_date] => 2025-08-13 18:00:31
+)
+
+[2025-08-13 15:00:31] Yeni oy eklendi: Başarılı
+[2025-08-13 15:00:31] İstatistikler: Array
+(
+    [like] => 0
+    [dislike] => 0
+    [attend] => 0
+    [not_attend] => 0
+    [average] => 5
+    [total] => 1
+)
+
+[2025-08-13 15:00:31] Derecelendirme oyları silindi: Evet
+[2025-08-13 15:00:31] Eklenecek veri: Array
+(
+    [post_id] => 352
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => rating
+    [vote_value] => 5
+    [vote_date] => 2025-08-13 18:00:31
+)
+
+[2025-08-13 15:00:31] Yeni oy eklendi: Başarılı
+[2025-08-13 15:00:31] İstatistikler: Array
+(
+    [like] => 0
+    [dislike] => 0
+    [attend] => 0
+    [not_attend] => 0
+    [average] => 5
+    [total] => 1
+)
+
+[2025-08-13 15:00:33] Nonce kontrol: Başarılı
+[2025-08-13 15:00:33] İşleniyor: post_id=352, vote_type=rating, rating=5
+[2025-08-13 15:00:33] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-13 15:00:33] Nonce kontrol: Başarılı
+[2025-08-13 15:00:33] İşleniyor: post_id=352, vote_type=rating, rating=5
+[2025-08-13 15:00:33] Tablo kontrol ediliyor: wp_event_votes
+[2025-08-13 15:00:33] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-13 15:00:33] Tablo başarıyla oluşturuldu/güncellendi: wp_event_votes
+[2025-08-13 15:00:33] Mevcut zaman: 2025-08-13 18:00:33
+[2025-08-13 15:00:33] Mevcut zaman: 2025-08-13 18:00:33
+[2025-08-13 15:00:33] Oy kategorisi: rating
+[2025-08-13 15:00:33] Oy kategorisi: rating
+[2025-08-13 15:00:33] Derecelendirme oyları silindi: Evet
+[2025-08-13 15:00:33] Eklenecek veri: Array
+(
+    [post_id] => 352
+    [user_ip] => 127.0.0.1
+    [user_agent_hash] => 018ec653698805f621bf8090f3a2334a
+    [vote_type] => rating
+    [vote_value] => 5
+    [vote_date] => 2025-08-13 18:00:33
+)
+
+[2025-08-13 15:00:33] Yeni oy eklendi: Başarılı
+[2025-08-13 15:00:33] Yeni oy eklendi: Başarılı
+[2025-08-13 15:00:33] İstatistikler: Array
+(
+    [like] => 0
+    [dislike] => 0
+    [attend] => 0
+    [not_attend] => 0
+    [average] => 5
+    [total] => 2
+)
+
+[2025-08-13 15:00:33] İstatistikler: Array
+(
+    [like] => 0
+    [dislike] => 0
+    [attend] => 0
+    [not_attend] => 0
+    [average] => 5
+    [total] => 2
+)
+
+[2025-09-03 08:00:38] AJAX isteği alındı
+[2025-09-03 08:00:38] POST: Array
+(
+)
+
+[2025-09-03 08:00:41] Hata: Invalid request

@@ -1,0 +1,190 @@
+# Copyright (C) 2023 Mehmet Gökmen
+# This file is distributed under the GPL-2.0+.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Event Interaction Rating 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/event-interaction-"
+"rating\n"
+"POT-Creation-Date: 2025-08-11 16:26+0200\n"
+"PO-Revision-Date: 2025-08-11 16:37+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de_CH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+"X-Domain: event-interaction-rating\n"
+
+#. Plugin Name of the plugin
+msgid "Event Interaction Rating"
+msgstr "Veranstaltungs-Interaktions-Bewertung"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+msgid "http://gokmennet.blogspot.com"
+msgstr "http://gokmennet.blogspot.com"
+
+#. Description of the plugin
+msgid "Participation, liking and rating system for WordPress events."
+msgstr "Teilnahme-, Like- und Bewertungssystem für WordPress-Veranstaltungen."
+
+#. Author of the plugin
+msgid "Mehmet Gökmen"
+msgstr ""
+
+#: admin/class-eir-admin.php:108
+msgid "Interaction Settings"
+msgstr "Interaktionseinstellungen"
+
+#: admin/class-eir-admin.php:128
+msgid "Show Like/Dislike"
+msgstr "Like/Dislike anzeigen"
+
+#: admin/class-eir-admin.php:134
+msgid "Show Attendance Buttons"
+msgstr "Teilnahme-Buttons anzeigen"
+
+#: admin/class-eir-admin.php:140
+msgid "Show Star Rating"
+msgstr "Stern-Bewertung anzeigen"
+
+#: admin/class-eir-admin.php:143
+msgid "Attendance End Date:"
+msgstr "Teilnahme-Enddatum:"
+
+#: admin/partials/eir-admin-display.php:12
+msgid "Event Interaction Rating Settings"
+msgstr "Veranstaltungs-Interaktions-Bewertungs-Einstellungen"
+
+#: admin/partials/eir-admin-display.php:13
+msgid "Track votes and attendance statistics for your events."
+msgstr ""
+"Verfolgen Sie Abstimmungs- und Teilnahmestatistiken für Ihre Veranstaltungen."
+
+#: admin/partials/eir-admin-display.php:19
+msgid "Summary Statistics"
+msgstr "Zusammenfassende Statistiken"
+
+#: admin/partials/eir-admin-display.php:22
+#: admin/partials/eir-admin-display.php:50
+msgid "Total Votes"
+msgstr "Gesamtstimmen"
+
+#: admin/partials/eir-admin-display.php:26
+msgid "Active Events"
+msgstr "Aktive Veranstaltungen"
+
+#: admin/partials/eir-admin-display.php:30
+msgid "Average Rating"
+msgstr "Durchschnittliche Bewertung"
+
+#: admin/partials/eir-admin-display.php:38
+msgid "Detailed Statistics"
+msgstr "Detaillierte Statistiken"
+
+#: admin/partials/eir-admin-display.php:39
+msgid ""
+"Most voted content among recently added content (maximum 30 items shown)"
+msgstr ""
+"Am meisten abgestimmte Inhalte unter kürzlich hinzugefügten Inhalten "
+"(maximal 30 Einträge)"
+
+#: admin/partials/eir-admin-display.php:44
+msgid "Post Title"
+msgstr "Beitragstitel"
+
+#: admin/partials/eir-admin-display.php:45 includes/class-eir-public.php:131
+msgid "Attending"
+msgstr "Teilnehmen"
+
+#: admin/partials/eir-admin-display.php:46 includes/class-eir-public.php:134
+msgid "Not Attending"
+msgstr "Nicht teilnehmen"
+
+#: admin/partials/eir-admin-display.php:47
+msgid "Likes"
+msgstr "Likes"
+
+#: admin/partials/eir-admin-display.php:48
+msgid "Dislikes"
+msgstr "Dislikes"
+
+#: admin/partials/eir-admin-display.php:49
+msgid "Star Average"
+msgstr "Stern-Durchschnitt"
+
+#: admin/partials/eir-admin-display.php:76
+msgid "No votes have been cast yet."
+msgstr "Es wurden noch keine Stimmen abgegeben."
+
+#: admin/partials/eir-admin-display.php:86
+msgid "Content Type Settings"
+msgstr "Inhaltstyp-Einstellungen"
+
+#: admin/partials/eir-admin-display.php:87
+msgid "Select which content types can be voted on."
+msgstr "Wählen Sie aus, über welche Inhaltstypen abgestimmt werden kann."
+
+#: admin/partials/eir-admin-display.php:91
+msgid "Content Types:"
+msgstr "Inhaltstypen:"
+
+#: admin/partials/eir-admin-display.php:105
+msgid "Export Data"
+msgstr "Daten exportieren"
+
+#: admin/partials/eir-admin-display.php:106
+msgid "Export your statistical data as a CSV file."
+msgstr "Exportieren Sie Ihre statistischen Daten als CSV-Datei."
+
+#: admin/partials/eir-admin-display.php:109
+msgid "All Data"
+msgstr "Alle Daten"
+
+#: admin/partials/eir-admin-display.php:110
+msgid "Votes Only"
+msgstr "Nur Stimmen"
+
+#: admin/partials/eir-admin-display.php:111
+msgid "Events Only"
+msgstr "Nur Veranstaltungen"
+
+#: admin/partials/eir-admin-display.php:114
+msgid "Export as CSV"
+msgstr "Als CSV exportieren"
+
+#: admin/partials/eir-admin-display.php:119
+msgid "Custom CSS"
+msgstr "Benutzerdefiniertes CSS"
+
+#: admin/partials/eir-admin-display.php:120
+msgid "Add CSS code to customize the appearance of vote buttons."
+msgstr ""
+"Fügen Sie CSS-Code hinzu, um das Erscheinungsbild der Abstimmungsbuttons "
+"anzupassen."
+
+#: admin/partials/eir-admin-display.php:127
+msgid "Save Settings"
+msgstr "Einstellungen speichern"
+
+#: includes/class-eir-public.php:112
+msgid "Like"
+msgstr "Gefällt mir"
+
+#: includes/class-eir-public.php:115
+msgid "Dislike"
+msgstr "Gefällt mir nicht"
+
+#: includes/class-eir-public.php:130
+msgid "I Will Attend"
+msgstr "Ich werde teilnehmen"
+
+#: includes/class-eir-public.php:133
+msgid "I Will Not Attend"
+msgstr "Ich werde nicht teilnehmen"
+
+#: includes/class-eir-public.php:162
+msgid "%d Star"
+msgstr "%d Stern"

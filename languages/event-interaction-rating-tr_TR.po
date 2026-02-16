@@ -1,0 +1,197 @@
+# Copyright (C) 2023 Mehmet Gökmen
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: Event Interaction Rating 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/event-interaction-rating\n"
+"POT-Creation-Date: 2023-10-25T12:00:00+00:00\n"
+"PO-Revision-Date: 2023-10-25 12:00+0300\n"
+"Last-Translator: Mehmet Gökmen <info@gokmennet.com>\n"
+"Language-Team: Türkçe <info@gokmennet.com>\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.0.1\n"
+"X-Domain: event-interaction-rating\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+msgid "Event Interaction Rating"
+msgstr "Etkinlik Etkileşim Değerlendirmesi"
+
+#. Plugin URI of the plugin
+msgid "http://gokmennet.blogspot.com"
+msgstr "http://gokmennet.blogspot.com"
+
+#. Description of the plugin
+msgid "Participation, liking and rating system for WordPress events."
+msgstr "WordPress etkinlikleri için katılım, beğeni ve oylama sistemi."
+
+#. Author of the plugin
+msgid "Mehmet Gökmen"
+msgstr "Mehmet Gökmen"
+
+#. Author URI of the plugin
+msgid "http://gokmennet.blogspot.com"
+msgstr "http://gokmennet.blogspot.com"
+
+#: admin/class-eir-admin.php:108
+msgid "Interaction Settings"
+msgstr "Etkileşim Ayarları"
+
+#: admin/class-eir-admin.php:128
+msgid "Show Like/Dislike"
+msgstr "Beğeni/Beğenmeme göster"
+
+#: admin/class-eir-admin.php:134
+msgid "Show Attendance Buttons"
+msgstr "Katılım butonlarını göster"
+
+#: admin/class-eir-admin.php:140
+msgid "Show Star Rating"
+msgstr "Yıldızlı derecelendirmeyi göster"
+
+#: admin/class-eir-admin.php:143
+msgid "Attendance End Date:"
+msgstr "Katılım Son Tarihi:"
+
+#: admin/partials/eir-admin-display.php:12
+msgid "Event Interaction Rating Settings"
+msgstr "Etkinlik Etkileşim Değerlendirme Ayarları"
+
+#: admin/partials/eir-admin-display.php:13
+msgid "Track votes and attendance statistics for your events."
+msgstr "Etkinlikleriniz için oy ve katılım istatistiklerini takip edin."
+
+#: admin/partials/eir-admin-display.php:19
+msgid "Summary Statistics"
+msgstr "Özet İstatistikler"
+
+#: admin/partials/eir-admin-display.php:22
+msgid "Total Votes"
+msgstr "Toplam Oylar"
+
+#: admin/partials/eir-admin-display.php:26
+msgid "Active Events"
+msgstr "Aktif Etkinlikler"
+
+#: admin/partials/eir-admin-display.php:30
+msgid "Average Rating"
+msgstr "Ortalama Puan"
+
+#: admin/partials/eir-admin-display.php:38
+msgid "Detailed Statistics"
+msgstr "Detaylı İstatistikler"
+
+#: admin/partials/eir-admin-display.php:39
+msgid "Most voted content among recently added content (maximum 30 items shown)"
+msgstr "Son eklenen içerikler arasında en çok oy alan içerikler (en fazla 30 içerik gösterilir)"
+
+#: admin/partials/eir-admin-display.php:44
+msgid "Post Title"
+msgstr "Yazı Başlığı"
+
+#: admin/partials/eir-admin-display.php:45
+msgid "Attending"
+msgstr "Katılıyorum"
+
+#: admin/partials/eir-admin-display.php:46
+msgid "Not Attending"
+msgstr "Katılmıyorum"
+
+#: admin/partials/eir-admin-display.php:47
+msgid "Likes"
+msgstr "Beğeni"
+
+#: admin/partials/eir-admin-display.php:48
+msgid "Dislikes"
+msgstr "Beğenmeme"
+
+#: admin/partials/eir-admin-display.php:49
+msgid "Star Average"
+msgstr "Yıldız Ortalaması"
+
+#: admin/partials/eir-admin-display.php:50
+msgid "Total Votes"
+msgstr "Toplam Oy"
+
+#: admin/partials/eir-admin-display.php:76
+msgid "No votes have been cast yet."
+msgstr "Henüz hiç oy kullanılmamış."
+
+#: admin/partials/eir-admin-display.php:86
+msgid "Content Type Settings"
+msgstr "İçerik Türü Ayarları"
+
+#: admin/partials/eir-admin-display.php:87
+msgid "Select which content types can be voted on."
+msgstr "Hangi içerik türlerinde oylama yapılabilir olduğunu seçin."
+
+#: admin/partials/eir-admin-display.php:91
+msgid "Content Types:"
+msgstr "İçerik Türleri:"
+
+#: admin/partials/eir-admin-display.php:105
+msgid "Export Data"
+msgstr "Veri Dışa Aktarma"
+
+#: admin/partials/eir-admin-display.php:106
+msgid "Export your statistical data as a CSV file."
+msgstr "İstatistik verilerinizi CSV dosyası olarak dışa aktarın."
+
+#: admin/partials/eir-admin-display.php:109
+msgid "All Data"
+msgstr "Tüm Veriler"
+
+#: admin/partials/eir-admin-display.php:110
+msgid "Votes Only"
+msgstr "Sadece Oylar"
+
+#: admin/partials/eir-admin-display.php:111
+msgid "Events Only"
+msgstr "Sadece Etkinlikler"
+
+#: admin/partials/eir-admin-display.php:114
+msgid "Export as CSV"
+msgstr "CSV Olarak Dışa Aktar"
+
+#: admin/partials/eir-admin-display.php:119
+msgid "Custom CSS"
+msgstr "Özel CSS"
+
+#: admin/partials/eir-admin-display.php:120
+msgid "Add CSS code to customize the appearance of vote buttons."
+msgstr "Oy butonlarının görünümünü özelleştirmek için CSS kodları ekleyin."
+
+#: admin/partials/eir-admin-display.php:127
+msgid "Save Settings"
+msgstr "Ayarları Kaydet"
+
+#: includes/class-eir-public.php:112
+msgid "Like"
+msgstr "Beğen"
+
+#: includes/class-eir-public.php:115
+msgid "Dislike"
+msgstr "Beğenme"
+
+#: includes/class-eir-public.php:130
+msgid "I Will Attend"
+msgstr "Katılacağım"
+
+#: includes/class-eir-public.php:131
+msgid "Attending"
+msgstr "Katılıyorum"
+
+#: includes/class-eir-public.php:133
+msgid "I Will Not Attend"
+msgstr "Katılmayacağım"
+
+#: includes/class-eir-public.php:134
+msgid "Not Attending"
+msgstr "Katılmıyorum"
+
+#: includes/class-eir-public.php:162
+msgid "%d Star"
+msgstr "%d Yıldız" 
